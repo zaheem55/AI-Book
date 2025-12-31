@@ -414,9 +414,6 @@ git push origin feature/amazing-feature
 
 <div align="center">
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/ai-spec-driven-book?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/ai-spec-driven-book?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/yourusername/ai-spec-driven-book?style=social)
 
 </div>
 
@@ -471,7 +468,7 @@ MIT License - Free to use, modify, and distribute
 
 <img src="https://img.icons8.com/fluency/96/000000/user-male-circle.png" width="100"/>
 
-# **Ali Askari**
+# **Zaheem hassan**
 
 *Building the future of learning through clean design, clear specs, and modern tooling.*
 
