@@ -435,11 +435,6 @@ git push origin feature/amazing-feature
 
 ### 📱 Social Media
 
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/yourpage)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/yourpage)
-[![Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yourhandle)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
-
 </div>
 
 <br/>
@@ -531,7 +526,7 @@ If this project helps you learn and grow, consider supporting it:
 
 <br/>
 
-**Made with ❤️ and ☕ by Ali Askari**
+**Made with ❤️ and ☕ by Zaheem Hassan**
 
 *Last Updated: December 2024*
 
